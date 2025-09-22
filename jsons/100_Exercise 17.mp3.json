@@ -1,0 +1,467 @@
+{
+    "chunks": [
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 0.0,
+            "end": 2.5,
+            "text": " Guys, I told you about Tailwind CSS."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 2.5,
+            "end": 6.38,
+            "text": " In this video, you have to use it and design a basic layout"
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 6.38,
+            "end": 7.92,
+            "text": " so that your confidence increases."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 7.92,
+            "end": 11.76,
+            "text": " Like this video and write Sigma Patch Off in the comment section below."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 11.76,
+            "end": 13.38,
+            "text": " Let's go to the computer screen."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 13.38,
+            "end": 15.38,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 23.1,
+            "end": 25.34,
+            "text": " So, first of all, everyone write in the comment section"
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 25.34,
+            "end": 28.54,
+            "text": " Congrats for the century because this is the 100th video."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 28.54,
+            "end": 32.96,
+            "text": " And when I started this course, I never thought that 100 videos will be made."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 32.96,
+            "end": 34.46,
+            "text": " And it will be made so easily."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 34.46,
+            "end": 36.339999999999996,
+            "text": " And it took a lot of hard work."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 36.339999999999996,
+            "end": 37.84,
+            "text": " But we have done it."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 37.84,
+            "end": 39.26,
+            "text": " Finally, we have done it."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 39.26,
+            "end": 42.76,
+            "text": " And I am really proud that we have completed 100 videos."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 42.76,
+            "end": 44.54,
+            "text": " And this course went so well."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 44.54,
+            "end": 46.18,
+            "text": " You gave so much love."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 46.18,
+            "end": 52.42,
+            "text": " So, with that said, we are going to do a card designing exercise with Tailwind CSS."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 52.42,
+            "end": 56.0,
+            "text": " You have to use Tailwind CSS to design a layout."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 56.0,
+            "end": 57.88,
+            "text": " So, this is the layout that you have to make."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 57.88,
+            "end": 60.68,
+            "text": " Installing VS Code, you have to make this."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 60.68,
+            "end": 62.3,
+            "text": " You don't have to match the font."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 62.3,
+            "end": 64.42,
+            "text": " You just have to make it roughly."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 64.42,
+            "end": 67.5,
+            "text": " And you don't have to bring this one."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 67.5,
+            "end": 68.72,
+            "text": " Just make this from here."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 68.72,
+            "end": 71.8,
+            "text": " And this title and this is what is written."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 71.8,
+            "end": 73.6,
+            "text": " If you remember, we have done it before."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 73.6,
+            "end": 77.76,
+            "text": " And you will tell me in the comment section which exercise number we have done."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 77.76,
+            "end": 80.46000000000001,
+            "text": " But you have to do it with the help of Tailwind CSS."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 80.46000000000001,
+            "end": 82.88,
+            "text": " So, I will write the problem statement here."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 82.88,
+            "end": 84.6,
+            "text": " I will write this in the problem statement."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 84.6,
+            "end": 85.6,
+            "text": " Design."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 85.6,
+            "end": 86.6,
+            "text": " Design."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 86.6,
+            "end": 88.6,
+            "text": " And I will write here."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 88.6,
+            "end": 91.6,
+            "text": " Index.html."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 91.6,
+            "end": 95.6,
+            "text": " Design.layout.png."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 95.6,
+            "end": 100.6,
+            "text": " Using NodeJS and Tailwind CSS."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 100.6,
+            "end": 103.6,
+            "text": " Now you will say, why did you write NodeJS?"
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 103.6,
+            "end": 108.6,
+            "text": " All the Tailwind setup that I had made in the last video, you have to do it now."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 108.6,
+            "end": 110.1,
+            "text": " I mean, you have to do it from the beginning."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 110.1,
+            "end": 112.1,
+            "text": " You have to practice."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 112.32,
+            "end": 113.32,
+            "text": " I don't know if you have to do it."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 113.32,
+            "end": 114.32,
+            "text": " You have to do it."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 114.32,
+            "end": 115.32,
+            "text": " You will make it after that."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 115.32,
+            "end": 119.32,
+            "text": " And this play.tailwindcss.com which I told you in the last video."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 119.32,
+            "end": 123.32,
+            "text": " Don't think that you have become very smart by learning play.tailwindcss.com."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 123.32,
+            "end": 125.82,
+            "text": " And you can make the layout and catch me."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 125.82,
+            "end": 132.32,
+            "text": " No, I want you to do the proper NodeJS installation."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 132.32,
+            "end": 133.82,
+            "text": " I have given the steps for it."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 133.82,
+            "end": 135.32,
+            "text": " I have also uploaded the code on GitHub."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 135.32,
+            "end": 136.82,
+            "text": " You have to do it step by step."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 136.82,
+            "end": 138.82,
+            "text": " So, you guys go and do it."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 138.82,
+            "end": 141.32,
+            "text": " And I will upload the code on GitHub."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 141.54,
+            "end": 143.54,
+            "text": " And you guys also access this playlist."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 143.54,
+            "end": 144.54,
+            "text": " Click here and bookmark."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 144.54,
+            "end": 145.54,
+            "text": " Click here and save."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 145.54,
+            "end": 147.54,
+            "text": " Where will you click and save?"
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 147.54,
+            "end": 148.54,
+            "text": " Click here and save."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 149.54,
+            "end": 153.54,
+            "text": " And along with that, go to the first video and please give me 5 stars."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 153.54,
+            "end": 154.54,
+            "text": " I feel good from the heart."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 154.54,
+            "end": 157.54,
+            "text": " I have completed 100 videos in this free course."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 157.54,
+            "end": 162.54,
+            "text": " And I just ask you guys that in the first video, give me 5 stars."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 162.54,
+            "end": 163.54,
+            "text": " How is this course?"
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 163.54,
+            "end": 165.54,
+            "text": " And if you guys do this, I will feel good from the heart."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 165.54,
+            "end": 166.54,
+            "text": " That's all for now, guys."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 166.54,
+            "end": 168.54,
+            "text": " Thank you so much guys for watching this video."
+        },
+        {
+            "number": "100",
+            "title": "Exercise 17",
+            "start": 168.54,
+            "end": 170.76,
+            "text": " And I will see you next time."
+        }
+    ],
+    "text": " Guys, I told you about Tailwind CSS. In this video, you have to use it and design a basic layout so that your confidence increases. Like this video and write Sigma Patch Off in the comment section below. Let's go to the computer screen. Let's roll the intro. So, first of all, everyone write in the comment section Congrats for the century because this is the 100th video. And when I started this course, I never thought that 100 videos will be made. And it will be made so easily. And it took a lot of hard work. But we have done it. Finally, we have done it. And I am really proud that we have completed 100 videos. And this course went so well. You gave so much love. So, with that said, we are going to do a card designing exercise with Tailwind CSS. You have to use Tailwind CSS to design a layout. So, this is the layout that you have to make. Installing VS Code, you have to make this. You don't have to match the font. You just have to make it roughly. And you don't have to bring this one. Just make this from here. And this title and this is what is written. If you remember, we have done it before. And you will tell me in the comment section which exercise number we have done. But you have to do it with the help of Tailwind CSS. So, I will write the problem statement here. I will write this in the problem statement. Design. Design. And I will write here. Index.html. Design.layout.png. Using NodeJS and Tailwind CSS. Now you will say, why did you write NodeJS? All the Tailwind setup that I had made in the last video, you have to do it now. I mean, you have to do it from the beginning. You have to practice. I don't know if you have to do it. You have to do it. You will make it after that. And this play.tailwindcss.com which I told you in the last video. Don't think that you have become very smart by learning play.tailwindcss.com. And you can make the layout and catch me. No, I want you to do the proper NodeJS installation. I have given the steps for it. I have also uploaded the code on GitHub. You have to do it step by step. So, you guys go and do it. And I will upload the code on GitHub. And you guys also access this playlist. Click here and bookmark. Click here and save. Where will you click and save? Click here and save. And along with that, go to the first video and please give me 5 stars. I feel good from the heart. I have completed 100 videos in this free course. And I just ask you guys that in the first video, give me 5 stars. How is this course? And if you guys do this, I will feel good from the heart. That's all for now, guys. Thank you so much guys for watching this video. And I will see you next time."
+}

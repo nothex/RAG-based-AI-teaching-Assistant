@@ -1,0 +1,2777 @@
+{
+    "chunks": [
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 0.0,
+            "end": 3.16,
+            "text": " Guys, I gave you a layout design through tailwind."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 3.16,
+            "end": 6.16,
+            "text": " In this video, I will tell you the solution first."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 6.16,
+            "end": 9.8,
+            "text": " After that, I will give a shoutout to all those people who solved this problem."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 9.8,
+            "end": 13.92,
+            "text": " You just like this video and write Sigma batch OP in the comment section below."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 13.92,
+            "end": 15.280000000000001,
+            "text": " Let's go to the computer screen."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 15.280000000000001,
+            "end": 16.88,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 25.28,
+            "end": 28.48,
+            "text": " Alright guys, so we are going to solve the 17th question now."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 28.48,
+            "end": 32.0,
+            "text": " And here I will show you what the question was."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 32.0,
+            "end": 33.76,
+            "text": " So we have to design this card."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 33.76,
+            "end": 38.4,
+            "text": " And this card is the image of the first video."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 38.4,
+            "end": 40.64,
+            "text": " So I will right click and open image, tap new."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 40.64,
+            "end": 42.88,
+            "text": " And I got this image."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 42.88,
+            "end": 44.879999999999995,
+            "text": " So how will I make this layout from tailwind?"
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 44.879999999999995,
+            "end": 47.68,
+            "text": " First of all, I will declare it as an NPM project."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 47.68,
+            "end": 49.04,
+            "text": " So I will write NPM minute."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 49.04,
+            "end": 54.56,
+            "text": " One thing to note here is that it is not necessary to put minus y every time in NPM minute."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 54.56,
+            "end": 58.16,
+            "text": " There was a comment in that, someone said that NPM minute is also good."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 58.239999999999995,
+            "end": 61.68,
+            "text": " NPM minute is definitely good because it asks you the package name."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 61.68,
+            "end": 64.39999999999999,
+            "text": " Let's say I name it design the layout."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 64.39999999999999,
+            "end": 67.52,
+            "text": " Then it asks that now it says that capital letters cannot be there."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 67.52,
+            "end": 68.56,
+            "text": " So let's fix it."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 68.56,
+            "end": 71.44,
+            "text": " Design the layout."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 71.44,
+            "end": 73.52,
+            "text": " And after that you give a version in it."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 73.52,
+            "end": 74.96,
+            "text": " Let's make it 1.0.0."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 74.96,
+            "end": 80.88,
+            "text": " This is the solution for Sigma exercise number 17."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 80.88,
+            "end": 81.75999999999999,
+            "text": " Let's say I write."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 81.75999999999999,
+            "end": 83.12,
+            "text": " Then what will be the entry point?"
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 83.12,
+            "end": 85.52,
+            "text": " Let's say I say yes, it will be index.js."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 85.52,
+            "end": 86.32,
+            "text": " Entry point."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 86.32,
+            "end": 87.36,
+            "text": " What will be the test command?"
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 87.36,
+            "end": 88.32,
+            "text": " There is no test command."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 88.32,
+            "end": 89.6,
+            "text": " I don't even want to put git repo."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 89.6,
+            "end": 96.4,
+            "text": " Let's say I want to write here Sigma JavaScript tailwind."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 96.4,
+            "end": 98.0,
+            "text": " I write Harry in author."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 98.0,
+            "end": 99.68,
+            "text": " After that, the license is ok."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 99.68,
+            "end": 101.36,
+            "text": " And I say yes, all this is ok."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 101.36,
+            "end": 103.52,
+            "text": " So it will come in my package.json."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 103.52,
+            "end": 105.03999999999999,
+            "text": " Whatever I have entered in detail."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 105.03999999999999,
+            "end": 108.64,
+            "text": " Now I will show you how we will set up tailwind css."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 108.64,
+            "end": 111.84,
+            "text": " Like we have set up tailwind css."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 111.84,
+            "end": 113.12,
+            "text": " We will set up the same way."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 113.92,
+            "end": 116.88000000000001,
+            "text": " So we will go to this page of tailwind css."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 116.88000000000001,
+            "end": 118.4,
+            "text": " Slash doc slash installation."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 118.4,
+            "end": 122.72,
+            "text": " And we will install tailwind css by running this command."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 122.72,
+            "end": 125.44,
+            "text": " And I know this is unnecessary."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 125.44,
+            "end": 126.4,
+            "text": " But I will have to do it."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 126.4,
+            "end": 130.72,
+            "text": " Because I have to make it a tailwind css project."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 130.72,
+            "end": 132.16,
+            "text": " And give you the solution of this."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 132.16,
+            "end": 135.04000000000002,
+            "text": " So what we will do is wait."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 135.04000000000002,
+            "end": 136.4,
+            "text": " Wait, wait, wait."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 136.4,
+            "end": 139.20000000000002,
+            "text": " Tailwind css should be installed once."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 139.20000000000002,
+            "end": 141.28,
+            "text": " I hope you can see my terminal."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 142.24,
+            "end": 144.08,
+            "text": " And after this tailwind css init."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 145.04,
+            "end": 147.2,
+            "text": " What happened, I did not copy the code properly."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 147.84,
+            "end": 150.56,
+            "text": " I copied npx tailwind css init properly."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 151.6,
+            "end": 152.32,
+            "text": " Yes, I did it."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 152.32,
+            "end": 154.4,
+            "text": " By doing npx tailwind css init."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 154.4,
+            "end": 156.8,
+            "text": " Your tailwind css con file is made."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 156.8,
+            "end": 158.88,
+            "text": " So here I have made a star."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 158.88,
+            "end": 161.2,
+            "text": " That is, I want to track all the files."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 161.2,
+            "end": 163.76,
+            "text": " And I will do npm i wait."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 164.4,
+            "end": 169.76,
+            "text": " And the wait is wait run server."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 169.84,
+            "end": 174.32,
+            "text": " And what happens is that you do not remember the commands."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 174.32,
+            "end": 176.88,
+            "text": " So you just have to write wait in dev."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 176.88,
+            "end": 178.56,
+            "text": " And you have to add a script."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 178.56,
+            "end": 181.04,
+            "text": " And when you add a script in package.json."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 181.04,
+            "end": 181.92,
+            "text": " So what happens."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 181.92,
+            "end": 183.92,
+            "text": " Like suppose I have to run something here."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 183.92,
+            "end": 187.28,
+            "text": " Suppose I say I have to run wait in dev."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 187.28,
+            "end": 189.44,
+            "text": " So if I run npm run dev."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 190.48,
+            "end": 191.84,
+            "text": " So what will it do automatically."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 191.84,
+            "end": 192.88,
+            "text": " This command will run."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 192.88,
+            "end": 196.0,
+            "text": " As you can see that it has run a local server for me."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 196.0,
+            "end": 196.56,
+            "text": " Okay."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 196.56,
+            "end": 198.48,
+            "text": " And I will also run the tailwind watch script."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 198.88,
+            "end": 200.56,
+            "text": " Which we used to run every time."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 200.56,
+            "end": 202.88,
+            "text": " So this is my tailwind watch script."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 202.88,
+            "end": 205.44,
+            "text": " So I am saying that watch the input."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 205.44,
+            "end": 206.72,
+            "text": " I will make an src folder."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 207.76,
+            "end": 210.0,
+            "text": " And I will make input.css."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 210.0,
+            "end": 211.76,
+            "text": " In which I will put tailwind css."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 212.48,
+            "end": 213.28,
+            "text": " I am doing repetitive."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 213.28,
+            "end": 214.72,
+            "text": " I am doing a lot of repetitive things."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 214.72,
+            "end": 216.32,
+            "text": " But again, I have to set up."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 217.28,
+            "end": 220.72,
+            "text": " And here if I show you my index.html."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 221.35999999999999,
+            "end": 222.72,
+            "text": " So it looks like this."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 222.72,
+            "end": 226.64,
+            "text": " Now if I do bg red 50 here."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 226.64,
+            "end": 228.0,
+            "text": " And I write hey here."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 228.08,
+            "end": 230.64,
+            "text": " So this tailwind css should run."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 230.64,
+            "end": 231.44,
+            "text": " It didn't work."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 231.44,
+            "end": 234.56,
+            "text": " And it didn't work because I linked."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 234.56,
+            "end": 235.76,
+            "text": " By doing css."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 236.4,
+            "end": 239.44,
+            "text": " And by doing src.output.css."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 239.44,
+            "end": 240.08,
+            "text": " And it didn't include."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 240.08,
+            "end": 240.72,
+            "text": " And now it's on."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 240.72,
+            "end": 241.2,
+            "text": " See."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 241.2,
+            "end": 242.0,
+            "text": " So what do we have to do?"
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 242.0,
+            "end": 243.44,
+            "text": " We have to make a card from tailwind."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 243.44,
+            "end": 244.64,
+            "text": " It's not a big deal."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 244.64,
+            "end": 246.4,
+            "text": " So if I give a navbar here."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 246.4,
+            "end": 248.32,
+            "text": " Make a very basic navbar."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 248.32,
+            "end": 250.64,
+            "text": " And by doing ul.flex."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 251.2,
+            "end": 252.96,
+            "text": " And make li here."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 252.96,
+            "end": 254.0,
+            "text": " Write home here."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 254.0,
+            "end": 255.84,
+            "text": " And write about and contact here."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 256.64,
+            "end": 257.52,
+            "text": " Write about."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 257.59999999999997,
+            "end": 259.28,
+            "text": " And then write here contact."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 259.91999999999996,
+            "end": 260.71999999999997,
+            "text": " And then after that."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 260.71999999999997,
+            "end": 261.84,
+            "text": " One here."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 261.84,
+            "end": 262.88,
+            "text": " Put the main here."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 262.88,
+            "end": 264.15999999999997,
+            "text": " Inside the main I will say."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 264.15999999999997,
+            "end": 266.0,
+            "text": " That div.container."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 266.0,
+            "end": 267.35999999999996,
+            "text": " And div.card."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 267.91999999999996,
+            "end": 269.12,
+            "text": " And this card."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 269.12,
+            "end": 270.47999999999996,
+            "text": " Which will be my card."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 270.47999999999996,
+            "end": 271.2,
+            "text": " I will make it."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 271.2,
+            "end": 272.79999999999995,
+            "text": " I will do mxauto."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 272.79999999999995,
+            "end": 275.03999999999996,
+            "text": " And here I will write card here."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 275.68,
+            "end": 277.28,
+            "text": " And what am I trying to do here?"
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 277.28,
+            "end": 278.15999999999997,
+            "text": " Many of you must be thinking."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 278.15999999999997,
+            "end": 279.52,
+            "text": " What do you want to do?"
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 279.52,
+            "end": 280.56,
+            "text": " So let me show you."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 280.56,
+            "end": 282.08,
+            "text": " That I want to make this card."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 282.08,
+            "end": 282.56,
+            "text": " That's it."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 282.56,
+            "end": 284.32,
+            "text": " And here is my navbar."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 284.32,
+            "end": 285.76,
+            "text": " In this I display."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 286.64,
+            "end": 287.12,
+            "text": " Sorry."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 287.12,
+            "end": 289.12,
+            "text": " Class is equal to flex."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 289.12,
+            "end": 289.59999999999997,
+            "text": " I will write."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 290.56,
+            "end": 292.48,
+            "text": " And I will write class is equal to flex."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 292.48,
+            "end": 293.36,
+            "text": " As soon as I write."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 293.36,
+            "end": 294.24,
+            "text": " Card here is."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 294.24,
+            "end": 296.0,
+            "text": " Home about contact."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 296.0,
+            "end": 298.08,
+            "text": " And is my watch script running?"
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 298.08,
+            "end": 299.52,
+            "text": " Yes my watch script is running."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 300.32,
+            "end": 301.92,
+            "text": " And what will I do here?"
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 303.28,
+            "end": 303.92,
+            "text": " Dot."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 303.92,
+            "end": 305.68,
+            "text": " Slash src slash output.css."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 305.68,
+            "end": 306.4,
+            "text": " Okay."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 306.4,
+            "end": 308.15999999999997,
+            "text": " So I flexed the navbar."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 308.15999999999997,
+            "end": 311.59999999999997,
+            "text": " And I also flexed this ul."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 311.59999999999997,
+            "end": 313.92,
+            "text": " And here I have written star.html."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 313.92,
+            "end": 314.64,
+            "text": " In the content."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 314.64,
+            "end": 317.44,
+            "text": " So that it only detects html files."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 317.44,
+            "end": 318.4,
+            "text": " Now what will I do here?"
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 318.4,
+            "end": 320.24,
+            "text": " I will flex the card display first."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 320.24,
+            "end": 321.84,
+            "text": " And I will divide it into two parts."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 321.84,
+            "end": 323.36,
+            "text": " So here I will say."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 323.36,
+            "end": 323.84,
+            "text": " My card."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 323.84,
+            "end": 325.44,
+            "text": " I give a little gap in it."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 325.44,
+            "end": 327.12,
+            "text": " Assume I give gap 4."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 327.12,
+            "end": 329.91999999999996,
+            "text": " And in this bg slate."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 329.91999999999996,
+            "end": 331.36,
+            "text": " I give 950."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 331.36,
+            "end": 331.86,
+            "text": " And."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 332.56,
+            "end": 333.84,
+            "text": " I make text white."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 333.84,
+            "end": 335.68,
+            "text": " So that it looks a little like this."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 335.68,
+            "end": 337.84,
+            "text": " And in this I can set the height."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 337.84,
+            "end": 339.36,
+            "text": " Or I can give py."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 339.36,
+            "end": 341.12,
+            "text": " Assume I give py 9."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 341.12,
+            "end": 341.76,
+            "text": " Will it be more?"
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 341.76,
+            "end": 342.32,
+            "text": " Py 9."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 342.32,
+            "end": 343.03999999999996,
+            "text": " Yes, it's a little more."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 343.03999999999996,
+            "end": 343.84,
+            "text": " Py 9."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 343.84,
+            "end": 346.15999999999997,
+            "text": " I guess py 4 should be fine."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 346.15999999999997,
+            "end": 347.59999999999997,
+            "text": " And here I will simply make a card."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 347.59999999999997,
+            "end": 349.84,
+            "text": " I am not working on the navbar and all."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 349.84,
+            "end": 350.71999999999997,
+            "text": " So what will I do?"
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 350.71999999999997,
+            "end": 352.88,
+            "text": " That I will divide this card into two parts."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 352.88,
+            "end": 355.2,
+            "text": " First of all, I will put a display flex in it."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 355.2,
+            "end": 355.84,
+            "text": " And then in this."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 355.84,
+            "end": 356.34,
+            "text": " One."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 357.03999999999996,
+            "end": 359.67999999999995,
+            "text": " One part will cover the image."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 359.67999999999995,
+            "end": 361.52,
+            "text": " And one part will cover the text."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 361.52,
+            "end": 362.4,
+            "text": " Which will cover the text."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 362.4,
+            "end": 364.32,
+            "text": " In that I will give display flex."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 364.32,
+            "end": 367.52,
+            "text": " And I will make the flex direction column."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 367.52,
+            "end": 369.59999999999997,
+            "text": " So I made the flex direction column."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 369.59999999999997,
+            "end": 370.32,
+            "text": " And."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 370.32,
+            "end": 372.55999999999995,
+            "text": " Here if I see my card again."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 372.55999999999995,
+            "end": 373.35999999999996,
+            "text": " I have to make this."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 373.36,
+            "end": 374.8,
+            "text": " So I will write the title in it."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 374.8,
+            "end": 376.16,
+            "text": " And here I will write the second text."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 376.16,
+            "end": 378.32,
+            "text": " So the flex direction column I have given."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 378.32,
+            "end": 379.76,
+            "text": " I will make two divs in it."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 379.76,
+            "end": 381.28000000000003,
+            "text": " I will write the title in one."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 381.28000000000003,
+            "end": 383.6,
+            "text": " And if I make div 1 in it."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 383.6,
+            "end": 384.88,
+            "text": " It will be even better."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 384.88,
+            "end": 386.0,
+            "text": " And in that I am assuming."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 386.0,
+            "end": 386.96000000000004,
+            "text": " Installing."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 386.96000000000004,
+            "end": 388.08000000000004,
+            "text": " Installing."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 388.08000000000004,
+            "end": 389.12,
+            "text": " VS code."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 389.76,
+            "end": 390.26,
+            "text": " And."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 390.88,
+            "end": 392.24,
+            "text": " What was the title?"
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 392.24,
+            "end": 392.96000000000004,
+            "text": " I don't remember."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 392.96000000000004,
+            "end": 394.16,
+            "text": " And how websites work."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 395.12,
+            "end": 398.24,
+            "text": " And how websites work."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 398.24,
+            "end": 399.68,
+            "text": " And what will we do here?"
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 400.40000000000003,
+            "end": 403.52,
+            "text": " Sigma web dev course number."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 404.8,
+            "end": 406.24,
+            "text": " We will make it number one."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 406.24,
+            "end": 408.16,
+            "text": " So here I made it number one."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 409.2,
+            "end": 410.32,
+            "text": " And after doing this."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 410.32,
+            "end": 411.12,
+            "text": " We."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 411.12,
+            "end": 412.24,
+            "text": " Let's see how it looks now."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 413.12,
+            "end": 414.08,
+            "text": " So now it will look like this."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 414.08,
+            "end": 415.2,
+            "text": " I have not put image in it."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 415.2,
+            "end": 416.24,
+            "text": " Because this is my image."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 416.24,
+            "end": 418.32,
+            "text": " Which I have to put in src."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 418.32,
+            "end": 420.0,
+            "text": " So once I put this image in src."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 421.04,
+            "end": 422.08,
+            "text": " Which I will put here."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 422.08,
+            "end": 422.96000000000004,
+            "text": " By putting img."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 423.76,
+            "end": 425.2,
+            "text": " So I put this image."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 425.2,
+            "end": 426.4,
+            "text": " And it looks like this now."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 427.28000000000003,
+            "end": 427.92,
+            "text": " How it looks?"
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 427.92,
+            "end": 428.56,
+            "text": " It looks like this."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 428.56,
+            "end": 429.6,
+            "text": " So this card is made."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 429.6,
+            "end": 430.1,
+            "text": " Okay."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 430.1,
+            "end": 430.8,
+            "text": " And I do one thing."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 430.8,
+            "end": 432.32,
+            "text": " That in the container in which I have put it."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 432.32,
+            "end": 433.04,
+            "text": " In that I."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 433.68,
+            "end": 435.76,
+            "text": " I would like to give it up to my6."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 435.76,
+            "end": 437.28000000000003,
+            "text": " So that it can make a little distance."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 437.28000000000003,
+            "end": 438.4,
+            "text": " And I."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 438.4,
+            "end": 439.76,
+            "text": " The text of h1."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 440.56,
+            "end": 441.2,
+            "text": " I will say."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 441.2,
+            "end": 443.28000000000003,
+            "text": " That bold the font first."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 444.0,
+            "end": 444.56,
+            "text": " And."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 444.56,
+            "end": 445.84000000000003,
+            "text": " Text excel."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 445.84000000000003,
+            "end": 446.96,
+            "text": " I want to make it a little bigger."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 448.0,
+            "end": 449.12,
+            "text": " And it looks like this."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 449.12,
+            "end": 450.32,
+            "text": " Maybe 2xl."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 450.32,
+            "end": 451.12,
+            "text": " 3xl."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 451.12,
+            "end": 451.62,
+            "text": " Let's see."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 452.16,
+            "end": 453.52,
+            "text": " 3xl is not too big."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 453.52,
+            "end": 454.08,
+            "text": " But again."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 454.08,
+            "end": 454.88,
+            "text": " That depends upon."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 454.88,
+            "end": 455.38,
+            "text": " You."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 455.84000000000003,
+            "end": 458.0,
+            "text": " How big card you want to make."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 458.0,
+            "end": 458.5,
+            "text": " Okay."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 458.56,
+            "end": 460.48,
+            "text": " Now if you want to take this text."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 461.04,
+            "end": 462.4,
+            "text": " Which is code with harry."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 462.4,
+            "end": 464.0,
+            "text": " And you want to copy this."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 464.0,
+            "end": 465.44,
+            "text": " Then you copy it."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 465.44,
+            "end": 466.32,
+            "text": " It has also given me to copy."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 466.32,
+            "end": 467.2,
+            "text": " It has not given me to do."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 467.76,
+            "end": 469.76,
+            "text": " So I will inspect by right clicking."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 471.12,
+            "end": 472.96,
+            "text": " And I will copy from inside it."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 474.16,
+            "end": 475.2,
+            "text": " What happened?"
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 476.32,
+            "end": 477.36,
+            "text": " Right click and copy."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 478.08,
+            "end": 479.44,
+            "text": " And I think I have copied."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 479.44,
+            "end": 479.94,
+            "text": " Okay."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 480.24,
+            "end": 480.88,
+            "text": " And I will."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 480.88,
+            "end": 481.38,
+            "text": " This."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 482.08,
+            "end": 483.44,
+            "text": " I will bring it like this."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 484.4,
+            "end": 484.96,
+            "text": " Like this."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 484.96,
+            "end": 485.46,
+            "text": " Okay."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 486.48,
+            "end": 488.16,
+            "text": " And after doing this."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 488.32000000000005,
+            "end": 489.52000000000004,
+            "text": " I think I should be good."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 490.08000000000004,
+            "end": 491.28000000000003,
+            "text": " Class is equal to."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 493.04,
+            "end": 493.84000000000003,
+            "text": " I text."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 494.88000000000005,
+            "end": 495.44,
+            "text": " Excel."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 495.44,
+            "end": 496.24,
+            "text": " I do lg."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 496.24,
+            "end": 496.88000000000005,
+            "text": " Okay."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 496.88000000000005,
+            "end": 498.32000000000005,
+            "text": " And let's see how it looks."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 499.04,
+            "end": 500.32000000000005,
+            "text": " And I will make it smaller and bigger."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 500.32000000000005,
+            "end": 501.20000000000005,
+            "text": " And I will give my y."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 501.20000000000005,
+            "end": 502.08000000000004,
+            "text": " A little bit."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 502.08000000000004,
+            "end": 503.44000000000005,
+            "text": " But I can do one thing here."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 503.44000000000005,
+            "end": 504.72,
+            "text": " If I want to bring it to the center."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 504.72,
+            "end": 505.28000000000003,
+            "text": " And I will see."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 505.28000000000003,
+            "end": 506.24,
+            "text": " Is it in my layout."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 506.24,
+            "end": 507.76000000000005,
+            "text": " Is it in the center or not?"
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 507.76000000000005,
+            "end": 508.88,
+            "text": " So if I come in the image."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 508.88,
+            "end": 509.44000000000005,
+            "text": " Of my layout."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 509.44000000000005,
+            "end": 510.24,
+            "text": " It is not in the center."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 510.24,
+            "end": 510.8,
+            "text": " It is at the top."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 510.8,
+            "end": 512.5600000000001,
+            "text": " And it has a little top margin."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 512.5600000000001,
+            "end": 513.76,
+            "text": " So I would like to do this."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 513.76,
+            "end": 514.88,
+            "text": " I will give my y."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 514.88,
+            "end": 515.6800000000001,
+            "text": " Assume my y."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 516.4,
+            "end": 517.28,
+            "text": " I gave 4."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 517.28,
+            "end": 519.36,
+            "text": " So it got a little gap in the y-axis."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 519.36,
+            "end": 521.76,
+            "text": " And I would like to give it a little gap in the x-axis."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 521.76,
+            "end": 523.12,
+            "text": " So I am here."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 523.12,
+            "end": 525.1999999999999,
+            "text": " I could have set the gap here by the way."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 525.1999999999999,
+            "end": 526.3199999999999,
+            "text": " But what will I do in this."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 526.9599999999999,
+            "end": 528.3199999999999,
+            "text": " I will give mx4."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 529.12,
+            "end": 529.92,
+            "text": " And if I give mx4."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 529.92,
+            "end": 530.72,
+            "text": " It will shrink a little."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 530.72,
+            "end": 531.92,
+            "text": " And I will give mx4 in this too."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 532.64,
+            "end": 533.8399999999999,
+            "text": " I will give mx4 in both."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 535.36,
+            "end": 536.48,
+            "text": " And after giving mx4."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 536.48,
+            "end": 538.24,
+            "text": " It will shrink a little here and there."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 538.24,
+            "end": 539.36,
+            "text": " And if you want."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 539.36,
+            "end": 540.88,
+            "text": " That exactly it looks like this."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 540.88,
+            "end": 542.64,
+            "text": " So you have to fix its color."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 542.64,
+            "end": 543.12,
+            "text": " Background."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 543.12,
+            "end": 544.24,
+            "text": " You will have to fix everything."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 544.88,
+            "end": 546.8,
+            "text": " Like you have to make the background black."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 546.88,
+            "end": 548.56,
+            "text": " So if you want to go into that much detailing."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 548.56,
+            "end": 549.5999999999999,
+            "text": " So what do you do in the body."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 550.3199999999999,
+            "end": 552.56,
+            "text": " Class is equal to bg black."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 552.56,
+            "end": 553.1999999999999,
+            "text": " First of all."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 553.76,
+            "end": 554.9599999999999,
+            "text": " And text white."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 554.9599999999999,
+            "end": 555.5999999999999,
+            "text": " Okay."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 555.5999999999999,
+            "end": 557.28,
+            "text": " bg black text white."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 557.28,
+            "end": 558.4799999999999,
+            "text": " Then it will look like this."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 558.4799999999999,
+            "end": 559.12,
+            "text": " Okay."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 559.12,
+            "end": 560.56,
+            "text": " So was there anything else?"
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 560.56,
+            "end": 562.0,
+            "text": " I guess there was nothing else."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 562.0,
+            "end": 563.68,
+            "text": " If you want to shift the upper ranges."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 563.68,
+            "end": 564.4,
+            "text": " You know what to do."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 564.4,
+            "end": 564.88,
+            "text": " Okay."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 564.88,
+            "end": 566.0,
+            "text": " And the color of this."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 566.0,
+            "end": 567.1999999999999,
+            "text": " I would like to make it gray."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 567.1999999999999,
+            "end": 568.0,
+            "text": " Because it is white."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 568.0,
+            "end": 569.1999999999999,
+            "text": " And here is gray."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 569.1999999999999,
+            "end": 570.0799999999999,
+            "text": " So how will we do that?"
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 570.0799999999999,
+            "end": 571.12,
+            "text": " We have nothing here."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 571.12,
+            "end": 573.76,
+            "text": " We will write text gray here."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 573.76,
+            "end": 575.76,
+            "text": " And maybe 400."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 575.76,
+            "end": 576.72,
+            "text": " Now you have to see."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 576.72,
+            "end": 577.36,
+            "text": " How much do you have to do?"
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 577.36,
+            "end": 578.4,
+            "text": " 400 I feel is fine."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 578.4,
+            "end": 579.6,
+            "text": " So this way we can."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 579.6,
+            "end": 581.04,
+            "text": " Design this card."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 581.04,
+            "end": 582.72,
+            "text": " Exactly we have designed this card."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 582.72,
+            "end": 583.92,
+            "text": " And I hope that you all."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 583.92,
+            "end": 585.84,
+            "text": " Have designed this card."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 585.84,
+            "end": 587.76,
+            "text": " And I will also give a shout out to all of them."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 587.76,
+            "end": 589.6,
+            "text": " Who solved it."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 589.6,
+            "end": 590.0,
+            "text": " Okay."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 590.0,
+            "end": 592.72,
+            "text": " So I will sort comments by newest."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 592.72,
+            "end": 594.16,
+            "text": " I will scroll down."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 594.16,
+            "end": 596.08,
+            "text": " Very few people are solving the exercise."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 596.08,
+            "end": 597.36,
+            "text": " I scroll and come back."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 597.36,
+            "end": 598.56,
+            "text": " So brother Abhinav RK."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 598.56,
+            "end": 600.24,
+            "text": " Shout out to Shubham Verma."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 600.24,
+            "end": 602.0,
+            "text": " Shout out to Locate Admia."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 602.0,
+            "end": 603.4399999999999,
+            "text": " And they did exactly the same."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 603.4399999999999,
+            "end": 604.64,
+            "text": " Like I have done."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 604.72,
+            "end": 605.68,
+            "text": " Exactly the same."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 605.68,
+            "end": 607.36,
+            "text": " By putting flex box."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 607.36,
+            "end": 608.8,
+            "text": " They have done very well."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 608.8,
+            "end": 609.6,
+            "text": " There is only one thing."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 609.6,
+            "end": 611.28,
+            "text": " In the gap which they have taken 10%."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 611.28,
+            "end": 611.76,
+            "text": " Maybe you can use."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 611.76,
+            "end": 613.28,
+            "text": " Tailwind classes."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 613.28,
+            "end": 614.72,
+            "text": " But again if you do 10%."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 614.72,
+            "end": 616.3199999999999,
+            "text": " Then there is no problem."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 616.3199999999999,
+            "end": 617.84,
+            "text": " Then shout out to Mohit Kumar."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 617.84,
+            "end": 619.36,
+            "text": " Shout out to Yusuf Khan."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 619.36,
+            "end": 620.96,
+            "text": " Then shout out to Yuzur."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 620.96,
+            "end": 622.72,
+            "text": " And then shout out to Exo Gaming."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 622.72,
+            "end": 624.0,
+            "text": " Shout out to Sohail Sheikh."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 624.0,
+            "end": 625.68,
+            "text": " Shout out to Programmer."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 625.68,
+            "end": 627.04,
+            "text": " Shout out to Jaggar."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 627.04,
+            "end": 628.72,
+            "text": " Shout out to Dipantu Kundu."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 628.72,
+            "end": 630.0,
+            "text": " Shout out to Tejaswa Kundir."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 630.0,
+            "end": 631.04,
+            "text": " Shout out to Aartik Roy."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 631.04,
+            "end": 632.24,
+            "text": " Shout out to Akash."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 632.24,
+            "end": 633.12,
+            "text": " Shout out to Varun Chakraborty."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 633.12,
+            "end": 635.04,
+            "text": " Shout out to Harish Jaiswal."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 635.04,
+            "end": 636.0,
+            "text": " Shout out to Amish Iqbal."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 636.0,
+            "end": 636.8,
+            "text": " Shout out to Abhishek Singh."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 636.8,
+            "end": 638.32,
+            "text": " Shout out to underscore underscore."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 638.32,
+            "end": 640.32,
+            "text": " Shout out to 1851 Strong Minds."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 640.32,
+            "end": 641.84,
+            "text": " Shout out to Raj Kumar Bheel."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 641.84,
+            "end": 643.28,
+            "text": " Shout out to Imtinan Khan."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 643.28,
+            "end": 644.08,
+            "text": " Shout out to Azad."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 644.08,
+            "end": 644.88,
+            "text": " Shout out to Anubhav."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 644.88,
+            "end": 645.84,
+            "text": " Shout out to Abdullah."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 645.84,
+            "end": 646.88,
+            "text": " Shout out to Anonymous."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 647.52,
+            "end": 650.0,
+            "text": " Shout out to Shubho Bhindrakar."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 650.0,
+            "end": 651.68,
+            "text": " Shout out to MD Sajid."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 651.68,
+            "end": 653.28,
+            "text": " And then shout out to Shakeel."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 653.28,
+            "end": 654.32,
+            "text": " Shout out to Priyanshu."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 654.32,
+            "end": 655.6,
+            "text": " Shout out to Mubashir."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 655.6,
+            "end": 656.32,
+            "text": " And with this."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 657.52,
+            "end": 659.52,
+            "text": " We are going to conclude this video."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 659.52,
+            "end": 661.6800000000001,
+            "text": " If you have not accessed the playlist of Sigma."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 661.6800000000001,
+            "end": 662.72,
+            "text": " Then do access it."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 662.72,
+            "end": 663.28,
+            "text": " And with that."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 663.28,
+            "end": 665.84,
+            "text": " Please review this course in the first video."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 665.84,
+            "end": 668.48,
+            "text": " Now no one writes Sigma batch OP in the comment section."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 668.48,
+            "end": 671.12,
+            "text": " But if you will put a review in the first video."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 671.12,
+            "end": 672.4,
+            "text": " You will give me stars out of 5."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 672.4,
+            "end": 673.76,
+            "text": " What kind of course is this?"
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 673.76,
+            "end": 675.0400000000001,
+            "text": " So it will feel very good from the heart."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 675.0400000000001,
+            "end": 675.6,
+            "text": " That's all."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 675.6,
+            "end": 676.72,
+            "text": " If you will go and tell."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 676.72,
+            "end": 678.0,
+            "text": " Because if you have seen 100 videos."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 678.0,
+            "end": 679.36,
+            "text": " Then no one can do a better review than you."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 679.36,
+            "end": 679.84,
+            "text": " This course."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 680.48,
+            "end": 682.0,
+            "text": " That's all for now guys."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 682.0,
+            "end": 683.76,
+            "text": " Thank you so much guys for watching this video."
+        },
+        {
+            "number": "102",
+            "title": "Exercise 17",
+            "start": 683.76,
+            "end": 688.96,
+            "text": " And I will see you next time."
+        }
+    ],
+    "text": " Guys, I gave you a layout design through tailwind. In this video, I will tell you the solution first. After that, I will give a shoutout to all those people who solved this problem. You just like this video and write Sigma batch OP in the comment section below. Let's go to the computer screen. Let's roll the intro. Alright guys, so we are going to solve the 17th question now. And here I will show you what the question was. So we have to design this card. And this card is the image of the first video. So I will right click and open image, tap new. And I got this image. So how will I make this layout from tailwind? First of all, I will declare it as an NPM project. So I will write NPM minute. One thing to note here is that it is not necessary to put minus y every time in NPM minute. There was a comment in that, someone said that NPM minute is also good. NPM minute is definitely good because it asks you the package name. Let's say I name it design the layout. Then it asks that now it says that capital letters cannot be there. So let's fix it. Design the layout. And after that you give a version in it. Let's make it 1.0.0. This is the solution for Sigma exercise number 17. Let's say I write. Then what will be the entry point? Let's say I say yes, it will be index.js. Entry point. What will be the test command? There is no test command. I don't even want to put git repo. Let's say I want to write here Sigma JavaScript tailwind. I write Harry in author. After that, the license is ok. And I say yes, all this is ok. So it will come in my package.json. Whatever I have entered in detail. Now I will show you how we will set up tailwind css. Like we have set up tailwind css. We will set up the same way. So we will go to this page of tailwind css. Slash doc slash installation. And we will install tailwind css by running this command. And I know this is unnecessary. But I will have to do it. Because I have to make it a tailwind css project. And give you the solution of this. So what we will do is wait. Wait, wait, wait. Tailwind css should be installed once. I hope you can see my terminal. And after this tailwind css init. What happened, I did not copy the code properly. I copied npx tailwind css init properly. Yes, I did it. By doing npx tailwind css init. Your tailwind css con file is made. So here I have made a star. That is, I want to track all the files. And I will do npm i wait. And the wait is wait run server. And what happens is that you do not remember the commands. So you just have to write wait in dev. And you have to add a script. And when you add a script in package.json. So what happens. Like suppose I have to run something here. Suppose I say I have to run wait in dev. So if I run npm run dev. So what will it do automatically. This command will run. As you can see that it has run a local server for me. Okay. And I will also run the tailwind watch script. Which we used to run every time. So this is my tailwind watch script. So I am saying that watch the input. I will make an src folder. And I will make input.css. In which I will put tailwind css. I am doing repetitive. I am doing a lot of repetitive things. But again, I have to set up. And here if I show you my index.html. So it looks like this. Now if I do bg red 50 here. And I write hey here. So this tailwind css should run. It didn't work. And it didn't work because I linked. By doing css. And by doing src.output.css. And it didn't include. And now it's on. See. So what do we have to do? We have to make a card from tailwind. It's not a big deal. So if I give a navbar here. Make a very basic navbar. And by doing ul.flex. And make li here. Write home here. And write about and contact here. Write about. And then write here contact. And then after that. One here. Put the main here. Inside the main I will say. That div.container. And div.card. And this card. Which will be my card. I will make it. I will do mxauto. And here I will write card here. And what am I trying to do here? Many of you must be thinking. What do you want to do? So let me show you. That I want to make this card. That's it. And here is my navbar. In this I display. Sorry. Class is equal to flex. I will write. And I will write class is equal to flex. As soon as I write. Card here is. Home about contact. And is my watch script running? Yes my watch script is running. And what will I do here? Dot. Slash src slash output.css. Okay. So I flexed the navbar. And I also flexed this ul. And here I have written star.html. In the content. So that it only detects html files. Now what will I do here? I will flex the card display first. And I will divide it into two parts. So here I will say. My card. I give a little gap in it. Assume I give gap 4. And in this bg slate. I give 950. And. I make text white. So that it looks a little like this. And in this I can set the height. Or I can give py. Assume I give py 9. Will it be more? Py 9. Yes, it's a little more. Py 9. I guess py 4 should be fine. And here I will simply make a card. I am not working on the navbar and all. So what will I do? That I will divide this card into two parts. First of all, I will put a display flex in it. And then in this. One. One part will cover the image. And one part will cover the text. Which will cover the text. In that I will give display flex. And I will make the flex direction column. So I made the flex direction column. And. Here if I see my card again. I have to make this. So I will write the title in it. And here I will write the second text. So the flex direction column I have given. I will make two divs in it. I will write the title in one. And if I make div 1 in it. It will be even better. And in that I am assuming. Installing. Installing. VS code. And. What was the title? I don't remember. And how websites work. And how websites work. And what will we do here? Sigma web dev course number. We will make it number one. So here I made it number one. And after doing this. We. Let's see how it looks now. So now it will look like this. I have not put image in it. Because this is my image. Which I have to put in src. So once I put this image in src. Which I will put here. By putting img. So I put this image. And it looks like this now. How it looks? It looks like this. So this card is made. Okay. And I do one thing. That in the container in which I have put it. In that I. I would like to give it up to my6. So that it can make a little distance. And I. The text of h1. I will say. That bold the font first. And. Text excel. I want to make it a little bigger. And it looks like this. Maybe 2xl. 3xl. Let's see. 3xl is not too big. But again. That depends upon. You. How big card you want to make. Okay. Now if you want to take this text. Which is code with harry. And you want to copy this. Then you copy it. It has also given me to copy. It has not given me to do. So I will inspect by right clicking. And I will copy from inside it. What happened? Right click and copy. And I think I have copied. Okay. And I will. This. I will bring it like this. Like this. Okay. And after doing this. I think I should be good. Class is equal to. I text. Excel. I do lg. Okay. And let's see how it looks. And I will make it smaller and bigger. And I will give my y. A little bit. But I can do one thing here. If I want to bring it to the center. And I will see. Is it in my layout. Is it in the center or not? So if I come in the image. Of my layout. It is not in the center. It is at the top. And it has a little top margin. So I would like to do this. I will give my y. Assume my y. I gave 4. So it got a little gap in the y-axis. And I would like to give it a little gap in the x-axis. So I am here. I could have set the gap here by the way. But what will I do in this. I will give mx4. And if I give mx4. It will shrink a little. And I will give mx4 in this too. I will give mx4 in both. And after giving mx4. It will shrink a little here and there. And if you want. That exactly it looks like this. So you have to fix its color. Background. You will have to fix everything. Like you have to make the background black. So if you want to go into that much detailing. So what do you do in the body. Class is equal to bg black. First of all. And text white. Okay. bg black text white. Then it will look like this. Okay. So was there anything else? I guess there was nothing else. If you want to shift the upper ranges. You know what to do. Okay. And the color of this. I would like to make it gray. Because it is white. And here is gray. So how will we do that? We have nothing here. We will write text gray here. And maybe 400. Now you have to see. How much do you have to do? 400 I feel is fine. So this way we can. Design this card. Exactly we have designed this card. And I hope that you all. Have designed this card. And I will also give a shout out to all of them. Who solved it. Okay. So I will sort comments by newest. I will scroll down. Very few people are solving the exercise. I scroll and come back. So brother Abhinav RK. Shout out to Shubham Verma. Shout out to Locate Admia. And they did exactly the same. Like I have done. Exactly the same. By putting flex box. They have done very well. There is only one thing. In the gap which they have taken 10%. Maybe you can use. Tailwind classes. But again if you do 10%. Then there is no problem. Then shout out to Mohit Kumar. Shout out to Yusuf Khan. Then shout out to Yuzur. And then shout out to Exo Gaming. Shout out to Sohail Sheikh. Shout out to Programmer. Shout out to Jaggar. Shout out to Dipantu Kundu. Shout out to Tejaswa Kundir. Shout out to Aartik Roy. Shout out to Akash. Shout out to Varun Chakraborty. Shout out to Harish Jaiswal. Shout out to Amish Iqbal. Shout out to Abhishek Singh. Shout out to underscore underscore. Shout out to 1851 Strong Minds. Shout out to Raj Kumar Bheel. Shout out to Imtinan Khan. Shout out to Azad. Shout out to Anubhav. Shout out to Abdullah. Shout out to Anonymous. Shout out to Shubho Bhindrakar. Shout out to MD Sajid. And then shout out to Shakeel. Shout out to Priyanshu. Shout out to Mubashir. And with this. We are going to conclude this video. If you have not accessed the playlist of Sigma. Then do access it. And with that. Please review this course in the first video. Now no one writes Sigma batch OP in the comment section. But if you will put a review in the first video. You will give me stars out of 5. What kind of course is this? So it will feel very good from the heart. That's all. If you will go and tell. Because if you have seen 100 videos. Then no one can do a better review than you. This course. That's all for now guys. Thank you so much guys for watching this video. And I will see you next time."
+}

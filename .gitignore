@@ -1,0 +1,24 @@
+# Ignore media folders
+audios/
+videos/
+json/
+
+# Ignore Whisper repo
+whisper/
+
+# Ignore model artifacts
+*.joblib
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore environment and OS clutter
+.env
+.DS_Store
+Thumbs.db
+
+# Ignore IDE folders
+.vscode/
+.idea/
+
